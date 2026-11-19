@@ -8,24 +8,24 @@ const Home: React.FC = () => {
   const testimonials = [
     {
       id: 1,
-      name: 'Emily Chen',
+      name: 'Emily Chege',
       role: 'Student, Age 16',
       content: 'Transformed how I see technology! Complex concepts finally clicked.',
-      school: 'Tech Valley High'
+      school: 'Tetu High'
     },
     {
       id: 2,
-      name: 'Mr. Rodriguez',
-      role: 'STEM Teacher',
+      name: 'Mr. Lawrence',
+      role: 'ART Teacher',
       content: 'Perfectly bridges theory and real-world application.',
-      school: 'Innovation Academy'
+      school: 'MGA'
     },
     {
       id: 3,
-      name: 'Alex Thompson',
+      name: 'Alex Mwaniki',
       role: 'Student, Age 14',
       content: 'Built my first AI model - HomeHub made it fun and easy!',
-      school: 'Digital Futures School'
+      school: 'Makini School'
     }
   ];
 
