@@ -1,3 +1,4 @@
+
 .highlights-section {
   background: var(--background);
 }
@@ -40,7 +41,192 @@
   line-height: 1.6;
   margin: 0;
 }
-/* More compact testimonial cards */
+
+/* AI & Machine Learning learning pathway */
+
+.ai-learning-section {
+  background: var(--surface);
+}
+
+.ai-learning-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+  align-items: center;
+  gap: 3rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: clamp(2rem, 5vw, 4rem);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(124, 58, 237, 0.12),
+      transparent 32%
+    ),
+    var(--background);
+  box-shadow: 0 18px 50px rgba(15, 23, 42, 0.07);
+}
+
+.ai-learning-copy {
+  position: relative;
+  z-index: 1;
+}
+
+.ai-learning-eyebrow {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--primary-color);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+}
+
+.ai-learning-copy h2 {
+  max-width: 650px;
+  margin-bottom: 1rem;
+  color: var(--text);
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.12;
+}
+
+.ai-learning-copy p {
+  max-width: 650px;
+  margin-bottom: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.75;
+}
+
+.ai-learning-copy .ai-learning-intro {
+  color: var(--text);
+  font-size: 1.12rem;
+  font-weight: 500;
+}
+
+.ai-learning-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 1.5rem 0 1.75rem;
+}
+
+.ai-learning-topics span {
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.ai-learning-button {
+  gap: 0.65rem;
+  width: fit-content;
+}
+
+.ai-learning-credit {
+  display: block;
+  margin-top: 0.85rem;
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+}
+
+/* AI illustration */
+
+.ai-learning-visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 330px;
+}
+
+.ai-orbit {
+  position: absolute;
+  width: min(290px, 80%);
+  aspect-ratio: 1;
+  border: 1px solid rgba(37, 99, 235, 0.22);
+  border-radius: 50%;
+}
+
+.ai-orbit-one {
+  transform: rotate(35deg) scaleY(0.72);
+}
+
+.ai-orbit-two {
+  transform: rotate(-35deg) scaleY(0.72);
+  border-color: rgba(124, 58, 237, 0.25);
+}
+
+.ai-core {
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 142px;
+  height: 142px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    var(--primary-color),
+    var(--secondary-color)
+  );
+  color: #fff;
+  box-shadow: 0 15px 45px rgba(37, 99, 235, 0.28);
+}
+
+.ai-core span {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.ai-core small {
+  margin-top: 0.55rem;
+  font-size: 0.48rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.ai-node {
+  position: absolute;
+  z-index: 2;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--background);
+  color: var(--text);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.09);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.ai-node-python {
+  top: 12%;
+  left: 12%;
+}
+
+.ai-node-ml {
+  top: 18%;
+  right: 7%;
+}
+
+.ai-node-agents {
+  right: 8%;
+  bottom: 15%;
+}
+
+.ai-node-llm {
+  bottom: 12%;
+  left: 10%;
+}
+
+/* Testimonials */
+
 .testimonial-card {
   background: var(--background);
   padding: 1.5rem;
@@ -83,12 +269,44 @@
   font-size: 0.8rem;
 }
 
+/* Responsive layout */
+
+@media (max-width: 800px) {
+  .ai-learning-card {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .ai-learning-visual {
+    min-height: 280px;
+  }
+}
+
 @media (max-width: 768px) {
   .testimonial-card {
     padding: 1.25rem;
   }
-  
+
   .testimonial-content {
     font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .ai-learning-card {
+    padding: 1.5rem;
+    border-radius: 18px;
+  }
+
+  .ai-learning-copy h2 {
+    font-size: 2rem;
+  }
+
+  .ai-learning-button {
+    width: 100%;
+  }
+
+  .ai-learning-visual {
+    min-height: 250px;
   }
 }
